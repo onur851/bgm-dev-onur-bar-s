@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onur Barış - Kişisel Tanıtım</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0d1b2a, #1b263b);
+      color: #e0e1dd;
+    }
+
+    header {
+      background-color: #1b263b;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      color: #00b4d8;
+      transition: color 0.3s;
+    }
+
+    header h1:hover {
+      color: #90e0ef;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #adb5bd;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #00b4d8;
+      border-left: 5px solid #00b4d8;
+      padding-left: 10px;
+      transition: color 0.3s, border-color 0.3s;
+    }
+
+    h2:hover {
+      color: #90e0ef;
+      border-color: #90e0ef;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style-type: square;
+      margin-left: 25px;
+      line-height: 1.8;
+    }
+
+    ul li:hover {
+      color: #90e0ef;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0d1b2a;
+      color: #adb5bd;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    .info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(0, 180, 216, 0.15);
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 28px;
+      }
+
+      main {
+        margin: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Onur Barış</h1>
+    <p>17 yaşında Bilgisayar Mühendisliği öğrencisi Düzce Üniversitesi</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Hakkımda</h2>
+      <p>Merhaba ben Onur Barış 17 yaşındayım Düzce Üniversitesinde Bilgisayar Mühendisliği okuyorum Aslen İstanbulda yaşıyorum şuanda Düzcede Cahit Zarifoğlu KYK yurdunda kalıyorum Teknolojiye yazılıma ve mühendisliğe ilgi duyuyorum</p>
+    </section>
+
+    <section>
+      <h2>Eğitim Bilgileri</h2>
+      <div class="info">
+        <div class="card">
+          <h3>Üniversite</h3>
+          <p>Düzce Üniversitesi Bilgisayar Mühendisliği</p>
+        </div>
+        <div class="card">
+          <h3>Yaş</h3>
+          <p>17</p>
+        </div>
+        <div class="card">
+          <h3>Şehir</h3>
+          <p>İstanbul / Düzce</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hobilerim</h2>
+      <ul>
+        <li>Basketbol oynamak</li>
+        <li>Yüzmek</li>
+        <li>Bilardo oynamak</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>İletişim</h2>
+      <p>Bana ulaşmak isterseniz aşağıdaki bağlantılardan iletişime geçebilirsiniz</p>
+      <ul>
+        <li>E-posta <a href="mailto:onur@example.com" style="color:#00b4d8">onur@example.com</a></li>
+        <li>Adres Cahit Zarifoğlu KYK Yurdu Düzce</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Onur Barış Kişisel Tanıtım Sitesi HTML ve CSS
+  </footer>
+</body>
+</html
